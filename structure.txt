@@ -1,0 +1,31 @@
+api-test-framework/
+├── package.json
+├── .eslintrc.json
+├── README.md
+├── Jenkinsfile
+├── src/
+│   ├── runner.js
+│   ├── core/
+│   │   ├── TestRunner.js
+│   │   ├── ApiClient.js
+│   │   └── Assertion.js
+│   ├── scenarios/
+│   │   ├── user-login.scenario.js
+│   │   ├── user-registration.scenario.js
+│   │   └── product-api.scenario.js
+│   ├── reporters/
+│   │   ├── Reporter.js
+│   │   └── HtmlReporter.js
+│   ├── notifiers/
+│   │   ├── TeamsNotifier.js
+│   │   └── TelegramNotifier.js
+│   └── utils/
+│       ├── logger.js
+│       └── envLoader.js
+├── config/
+│   ├── scenarios/
+│   │   ├── user-login.env
+│   │   ├── user-registration.env
+│   │   └── product-api.env
+│   └── global.env
+└── reports/

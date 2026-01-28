@@ -1,0 +1,125 @@
+{
+  "total": 13,
+  "passed": 0,
+  "failed": 13,
+  "duration": 9,
+  "testDetails": [
+    {
+      "testName": "Positive: GET all products",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 3,
+      "timestamp": "2026-01-28T17:17:42.423Z"
+    },
+    {
+      "testName": "Positive: GET product by ID",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 1,
+      "timestamp": "2026-01-28T17:17:42.424Z"
+    },
+    {
+      "testName": "Positive: POST create new product",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 1,
+      "timestamp": "2026-01-28T17:17:42.425Z"
+    },
+    {
+      "testName": "Positive: PUT update product",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.425Z"
+    },
+    {
+      "testName": "Positive: DELETE product",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 1,
+      "timestamp": "2026-01-28T17:17:42.426Z"
+    },
+    {
+      "testName": "Negative: GET non-existent product",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.426Z"
+    },
+    {
+      "testName": "Negative: POST invalid product data",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.426Z"
+    },
+    {
+      "testName": "Positive: OPTIONS check CORS",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.426Z"
+    },
+    {
+      "testName": "Positive: Valid login credentials",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.427Z"
+    },
+    {
+      "testName": "Negative: Invalid email format",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 1,
+      "timestamp": "2026-01-28T17:17:42.428Z"
+    },
+    {
+      "testName": "Negative: Wrong password",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.428Z"
+    },
+    {
+      "testName": "Negative: Missing password field",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 1,
+      "timestamp": "2026-01-28T17:17:42.429Z"
+    },
+    {
+      "testName": "Performance: Login response time",
+      "passed": false,
+      "errors": [
+        "Invalid URL"
+      ],
+      "duration": 0,
+      "timestamp": "2026-01-28T17:17:42.429Z"
+    }
+  ]
+}

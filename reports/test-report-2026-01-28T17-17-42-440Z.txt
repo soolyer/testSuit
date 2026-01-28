@@ -1,0 +1,93 @@
+================================================================================
+API TEST REPORT
+================================================================================
+
+Generated: 2026-01-28T17:17:42.440Z
+Total Tests: 13
+Passed: 0
+Failed: 13
+Duration: 9ms
+Pass Rate: 0.00%
+
+================================================================================
+TEST DETAILS
+================================================================================
+
+1. Positive: GET all products
+   Status: FAILED ❌
+   Duration: 3ms
+   Errors:
+      - Invalid URL
+
+2. Positive: GET product by ID
+   Status: FAILED ❌
+   Duration: 1ms
+   Errors:
+      - Invalid URL
+
+3. Positive: POST create new product
+   Status: FAILED ❌
+   Duration: 1ms
+   Errors:
+      - Invalid URL
+
+4. Positive: PUT update product
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
+5. Positive: DELETE product
+   Status: FAILED ❌
+   Duration: 1ms
+   Errors:
+      - Invalid URL
+
+6. Negative: GET non-existent product
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
+7. Negative: POST invalid product data
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
+8. Positive: OPTIONS check CORS
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
+9. Positive: Valid login credentials
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
+10. Negative: Invalid email format
+   Status: FAILED ❌
+   Duration: 1ms
+   Errors:
+      - Invalid URL
+
+11. Negative: Wrong password
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
+12. Negative: Missing password field
+   Status: FAILED ❌
+   Duration: 1ms
+   Errors:
+      - Invalid URL
+
+13. Performance: Login response time
+   Status: FAILED ❌
+   Duration: 0ms
+   Errors:
+      - Invalid URL
+
